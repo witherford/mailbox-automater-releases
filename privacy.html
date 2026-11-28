@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy statement – Mailbox automater</title>
+<meta name="description" content="How the Mailbox automater Windows app handles your data.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" fill="var(--acc)"/><path d="M6 9l6 4 6-4" stroke="var(--on-acc)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Mailbox automater
+  </a>
+</header>
+
+<main>
+  <h1>Privacy statement</h1>
+  <p class="meta">Last updated 28 November 2026 · applies to Mailbox automater for Windows, version 0.1 and later</p>
+
+  <div class="summary">
+    <h2>In short</h2>
+    <ul>
+      <li>Mailbox automater runs entirely on your own PC. There is no Mailbox automater server.</li>
+      <li>Your emails stay in your Microsoft account. The app reads and organises them there, and never copies them anywhere else.</li>
+      <li>We don’t collect analytics, usage tracking, advertising data or crash reports, and we don’t sell or share any data.</li>
+      <li>Your rules, settings and activity history are saved only on your PC.</li>
+    </ul>
+  </div>
+
+  <h2>What the app does</h2>
+  <p>Mailbox automater is a Windows desktop app that tidies an Outlook.com, Hotmail or Live mailbox using rules you create — for example, adding a category to emails from a sender, or moving them into a folder after a number of days. It can run on a schedule using Windows Task Scheduler.</p>
+
+  <h2>Signing in to Microsoft</h2>
+  <p>You sign in through Microsoft’s own sign-in window. Mailbox automater never sees or stores your password. After you agree, Microsoft gives the app permission to:</p>
+  <ul>
+    <li><strong>Read your basic profile</strong> (name and email address), so the app can show which account is connected.</li>
+    <li><strong>Read and update your mail</strong>, so it can list folders, find emails that match your rules, add categories and move emails between folders.</li>
+    <li><strong>Stay signed in</strong>, so scheduled runs can work without asking you each time.</li>
+  </ul>
+  <p>The sign-in token Microsoft provides is stored on your PC using Windows’ built-in protected storage, and is removed when you sign out in Settings. You can also remove the app’s access at any time from your Microsoft account at <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</p>
+
+  <h2>Your emails</h2>
+  <p>The app talks directly from your PC to Microsoft (Microsoft Graph) to read email details it needs for your rules — sender, subject, date, folder and whether an email has been read — and to apply the changes you ask for. Email contents are processed only in your PC’s memory while a rule runs. Emails are never uploaded to, or stored by, Mailbox automater or anyone else.</p>
+  <p>Deleted Items and Junk Email are never scanned, and rules can never move mail into them.</p>
+
+  <h2>What is saved on your PC</h2>
+  <ul>
+    <li>Your rules, folder choices, schedule and app settings.</li>
+    <li>An activity history of what each run did (time, email subject and sender, action taken and rule used). It is kept for 90 days and then deleted automatically.</li>
+    <li>A technical log file used to diagnose problems, which stays on your PC unless you choose to send it to us.</li>
+  </ul>
+  <p>All of this lives in your Windows user profile (in the app’s AppData folder). You can open it from <em>Settings → Open data folder</em>, export your rules, and delete everything by uninstalling the app and removing that folder.</p>
+
+  <h2>Updates</h2>
+  <p>To keep the app up to date, it checks for new versions when it starts and every few hours by downloading a small version file from GitHub, where the installers are published (<a href="https://github.com/witherford/mailbox-automater-releases/releases">github.com/witherford/mailbox-automater-releases</a>). Like any website, GitHub receives your IP address and basic connection details when this happens; this is covered by <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. No information about you, your account or your mailbox is sent.</p>
+
+  <h2>Third parties</h2>
+  <p>The only services the app connects to are:</p>
+  <ul>
+    <li><strong>Microsoft</strong> — for sign-in and to access your mailbox (<a href="https://privacy.microsoft.com/privacystatement">Microsoft privacy statement</a>).</li>
+    <li><strong>GitHub</strong> — to check for and download updates.</li>
+  </ul>
+  <p>The app contains no advertising, analytics or tracking libraries.</p>
+
+  <h2>Children</h2>
+  <p>Mailbox automater is not aimed at children and does not knowingly collect information about anyone.</p>
+
+  <h2>Changes to this statement</h2>
+  <p>If the way the app handles data changes, this page will be updated before that version is released, and the date at the top will change.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy, or anything else? Open an issue at <a href="https://github.com/witherford/mailbox-automater-releases/issues">github.com/witherford/mailbox-automater-releases/issues</a>.</p>
+</main>
+
+<footer class="foot"><a href="./">Mailbox automater</a> · <a href="privacy.html">Privacy statement</a></footer>
+</body>
+</html>
