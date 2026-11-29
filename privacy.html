@@ -17,7 +17,7 @@
 
 <main>
   <h1>Privacy statement</h1>
-  <p class="meta">Last updated 28 November 2026 · applies to Mailbox automater for Windows, version 0.1 and later</p>
+  <p class="meta">Last updated 29 November 2026 · applies to Mailbox automater for Windows, version 0.1 and later</p>
 
   <div class="summary">
     <h2>In short</h2>
@@ -48,9 +48,16 @@
   <h2>What is saved on your PC</h2>
   <ul>
     <li>Your rules, folder choices, schedule and app settings.</li>
-    <li>An activity history of what each run did (time, email subject and sender, action taken and rule used). It is kept for 90 days and then deleted automatically.</li>
+    <li>An activity history of what each run did (time, email subject and sender, action taken and rule used), plus what’s needed to undo a run (the email’s Microsoft ID, its original folder, and its previous categories, flag, read state and importance). It is kept for 90 days and then deleted automatically.</li>
+    <li>Results of your folder and sender scans (folder names and counts; sender addresses, how many emails each sent and the ID of their latest email), and figures shown on the Insights screen. These are worked out on your PC.</li>
     <li>A technical log file used to diagnose problems, which stays on your PC unless you choose to send it to us.</li>
   </ul>
+  <h2>Attachments you choose to save</h2>
+  <p>If you set a rule to save attachments, the app downloads those attachment files from Microsoft and saves them only in the folder on your PC that you chose. They are never sent anywhere else. Undoing the run removes the files it saved.</p>
+
+  <h2>Unsubscribe helper</h2>
+  <p>To find unsubscribe links, the app reads the technical headers of each sender’s latest email (the standard “List-Unsubscribe” header). Nothing is sent automatically: only when you click a link does the sender’s own unsubscribe page open in your browser, or a ready-made email open in your email app. From then on you are dealing with that sender, under their privacy policy. Only secure (https) pages and email links are offered.</p>
+
   <p>All of this lives in your Windows user profile (in the app’s AppData folder). You can open it from <em>Settings → Open data folder</em>, export your rules, and delete everything by uninstalling the app and removing that folder.</p>
 
   <h2>Updates</h2>
