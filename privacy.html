@@ -23,9 +23,9 @@
     <h2>In short</h2>
     <ul>
       <li>Mailbox automater runs entirely on your own PC. There is no Mailbox automater server.</li>
-      <li>Your emails stay in your Microsoft account. The app reads and organises them there. It sends or forwards an email only if you make a rule that does so, and saves attachments only if you ask it to.</li>
+      <li>Your emails stay in your Microsoft account. The app reads and organises them there. It sends or forwards an email only if you make a rule that does so or click Unsubscribe, and saves attachments only if you ask it to.</li>
       <li>We don’t collect analytics, usage tracking, advertising data or crash reports, and we don’t sell or share any data.</li>
-      <li>Your rules, settings and activity history are saved only on your PC.</li>
+      <li>Your rules, settings and activity history are saved only on your PC, unless you choose a backup folder that is uploaded, such as one in OneDrive.</li>
     </ul>
   </div>
 
@@ -37,12 +37,13 @@
   <ul>
     <li><strong>Read your basic profile</strong> (name and email address), so the app can show which account is connected.</li>
     <li><strong>Read and update your mail</strong>, so it can list folders, find emails that match your rules, add categories and move emails between folders.</li>
+    <li><strong>Read and update your mailbox settings</strong>, for your Outlook categories, and for the Outlook rule made if you choose “Mark as junk”.</li>
     <li><strong>Stay signed in</strong>, so scheduled runs can work without asking you each time.</li>
   </ul>
   <p>Two more permissions are asked for separately, and only if you choose a feature that needs them:</p>
   <ul>
-    <li><strong>Read and update your calendar</strong>, to answer meeting invites, check whether you’re already busy, and add bill reminders you ask for.</li>
-    <li><strong>Send mail as you</strong>, to forward emails or reply with your own message when a rule you made says so.</li>
+    <li><strong>Read and update your calendar</strong>, to answer meeting invites, check whether you’re already busy, and add, change or remove the bills and deliveries you put in your calendar.</li>
+    <li><strong>Send mail as you</strong>, to forward emails or reply with your own message when a rule you made says so, and to send a sender’s unsubscribe email when you click Unsubscribe.</li>
   </ul>
   <p>The sign-in token Microsoft provides is stored on your PC using Windows’ built-in protected storage, and is removed when you sign out in Settings. You can also remove the app’s access at any time from your Microsoft account at <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</p>
 
@@ -51,14 +52,16 @@
   <p>Rules never look in Deleted Items or Junk Email. A rule you set to delete moves emails to Deleted Items.</p>
 
   <h2>Suggestions and reminders</h2>
-  <p>Once a day the app looks at who sent your emails from the last 90 days and which folder they ended up in, including Deleted Items, to suggest rules. You can turn this off in Settings. If you use the Reminders page, it also reads the text of emails that look like bills or renewals to find the date and amount, and compares emails you sent with the ones you received to see which have no answer. All of this happens on your PC.</p>
+  <p>Once a day the app looks at who sent your emails from the last 90 days and which folder they ended up in, including Deleted Items, to suggest rules. You can turn this off in Settings. If you use the Reminders page, it also reads the text of emails that look like bills, renewals or deliveries to find the date, amount, shop, courier and tracking or order number. For “Waiting for a reply” it compares emails you sent with the ones you received, in both directions and as far back as you choose, and reads their text to look for words that expect an answer. All of this happens on your PC.</p>
 
   <h2>What is saved on your PC</h2>
   <ul>
     <li>Your rules, folder choices, schedule and app settings.</li>
     <li>An activity history of what each run did (time, email subject and sender, action taken and rule used), plus what’s needed to undo a run (the email’s Microsoft ID, its original folder, and its previous categories, flag, read state and importance). It is kept for 90 days and then deleted automatically.</li>
     <li>Results of your folder and sender scans (folder names and counts; sender addresses, how many emails each sent and the ID of their latest email), and figures shown on the Insights screen. These are worked out on your PC.</li>
-    <li>What suggestions and reminders found: senders, folders and a few example subjects; company, date, amount and subject of bills; and the subject, date and recipients of emails with no answer.</li>
+    <li>What suggestions and reminders found: senders, folders and a few example subjects; company, date, amount and subject of bills; shop, courier, date, status and tracking or order number of deliveries; and the subject, date, people and matching words of emails with no answer.</li>
+    <li>Which senders you unsubscribed from, when and how, and how many emails are in your mailbox (counts only).</li>
+    <li>Your last 50 changes to rules, so you can undo them.</li>
     <li>A record of which emails were forwarded or replied to, and to whom, so none is sent twice.</li>
     <li>A technical log file used to diagnose problems, which stays on your PC unless you choose to send it to us.</li>
   </ul>
@@ -66,18 +69,28 @@
   <p>If you set a rule to save attachments, the app downloads those attachment files from Microsoft and saves them only in the folder on your PC that you chose. They are never sent anywhere else. Undoing the run removes the files it saved.</p>
 
   <h2>Unsubscribe helper</h2>
-  <p>To find unsubscribe links, the app reads the technical headers of each sender’s latest email (the standard “List-Unsubscribe” header). Nothing is sent automatically: only when you click a link does the sender’s own unsubscribe page open in your browser, or a ready-made email open in your email app. From then on you are dealing with that sender, under their privacy policy. Only secure (https) pages and email links are offered.</p>
+  <p>To find unsubscribe links, the app reads the technical headers of each sender’s latest email (the standard “List-Unsubscribe” header). Nothing happens until you click. Then, depending on what the sender offers, one of these happens:</p>
+  <ul>
+    <li><strong>By email:</strong> the sender’s unsubscribe email is sent from your account to the address in their email. They see your email address.</li>
+    <li><strong>By website:</strong> the app tells the sender’s website, over a secure (https) connection, that you want to unsubscribe. The website sees your internet (IP) address and the code in the sender’s link, which usually identifies you to them.</li>
+    <li><strong>On their page:</strong> the sender’s own page opens in your browser for you to finish.</li>
+  </ul>
+  <p>From then on you are dealing with that sender, under their privacy policy. Afterwards the app checks your mailbox to see whether they are still sending. “Mark as junk” doesn’t contact the sender: it makes a rule in your Outlook account that sends their emails to Junk, which you can undo.</p>
 
-  <p>All of this lives in your Windows user profile (in the app’s AppData folder). You can open it from <em>Settings → Open data folder</em>, export your rules, and delete everything by uninstalling the app and removing that folder.</p>
+  <h2>Backups of your rules</h2>
+  <p>The app saves a copy of your rules on each day they change, and before a big change. Rules can include email addresses. Copies are kept on your PC, in the app’s own folder or one you choose. If you choose a folder that another service uploads, such as OneDrive, that service receives the copies too. You can turn automatic backups off in Settings. Copies in a folder you chose stay there if you uninstall the app.</p>
+
+  <p>Apart from attachments and backups saved in folders you chose, all of this lives in your Windows user profile (in the app’s AppData folder). You can open it from <em>Settings → Open data folder</em>, export your rules, and delete everything by uninstalling the app and removing that folder.</p>
 
   <h2>Updates</h2>
-  <p>To keep the app up to date, it checks for new versions when it starts and every few hours by downloading a small version file from GitHub, where the installers are published (<a href="https://github.com/witherford/mailbox-automater-releases/releases">github.com/witherford/mailbox-automater-releases</a>). Like any website, GitHub receives your IP address and basic connection details when this happens; this is covered by <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. No information about you, your account or your mailbox is sent.</p>
+  <p>To keep the app up to date, it checks for new versions when it starts and every 30 minutes by downloading a small version file from GitHub, where the installers are published (<a href="https://github.com/witherford/mailbox-automater-releases/releases">github.com/witherford/mailbox-automater-releases</a>). Like any website, GitHub receives your IP address and basic connection details when this happens; this is covered by <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. No information about you, your account or your mailbox is sent. On Windows, a new version is installed by itself when nothing is running.</p>
 
   <h2>Third parties</h2>
   <p>The only services the app connects to are:</p>
   <ul>
     <li><strong>Microsoft</strong> — for sign-in and to access your mailbox (<a href="https://privacy.microsoft.com/privacystatement">Microsoft privacy statement</a>).</li>
     <li><strong>GitHub</strong> — to check for and download updates.</li>
+    <li><strong>A sender’s own unsubscribe website</strong> — only when you click Unsubscribe for that sender.</li>
   </ul>
   <p>The app contains no advertising, analytics or tracking libraries.</p>
 
