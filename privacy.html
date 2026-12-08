@@ -17,13 +17,13 @@
 
 <main>
   <h1>Privacy statement</h1>
-  <p class="meta">Last updated 29 November 2026 · applies to Mailbox automater for Windows, version 0.1 and later</p>
+  <p class="meta">Last updated 8 December 2026 · applies to Mailbox automater for Windows, version 0.1 and later</p>
 
   <div class="summary">
     <h2>In short</h2>
     <ul>
       <li>Mailbox automater runs entirely on your own PC. There is no Mailbox automater server.</li>
-      <li>Your emails stay in your Microsoft account. The app reads and organises them there, and never copies them anywhere else.</li>
+      <li>Your emails stay in your Microsoft account. The app reads and organises them there. It sends or forwards an email only if you make a rule that does so, and saves attachments only if you ask it to.</li>
       <li>We don’t collect analytics, usage tracking, advertising data or crash reports, and we don’t sell or share any data.</li>
       <li>Your rules, settings and activity history are saved only on your PC.</li>
     </ul>
@@ -39,17 +39,27 @@
     <li><strong>Read and update your mail</strong>, so it can list folders, find emails that match your rules, add categories and move emails between folders.</li>
     <li><strong>Stay signed in</strong>, so scheduled runs can work without asking you each time.</li>
   </ul>
+  <p>Two more permissions are asked for separately, and only if you choose a feature that needs them:</p>
+  <ul>
+    <li><strong>Read and update your calendar</strong>, to answer meeting invites, check whether you’re already busy, and add bill reminders you ask for.</li>
+    <li><strong>Send mail as you</strong>, to forward emails or reply with your own message when a rule you made says so.</li>
+  </ul>
   <p>The sign-in token Microsoft provides is stored on your PC using Windows’ built-in protected storage, and is removed when you sign out in Settings. You can also remove the app’s access at any time from your Microsoft account at <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</p>
 
   <h2>Your emails</h2>
-  <p>The app talks directly from your PC to Microsoft (Microsoft Graph) to read email details it needs for your rules — sender, subject, date, folder and whether an email has been read — and to apply the changes you ask for. Email contents are processed only in your PC’s memory while a rule runs. Emails are never uploaded to, or stored by, Mailbox automater or anyone else.</p>
-  <p>Deleted Items and Junk Email are never scanned, and rules can never move mail into them.</p>
+  <p>The app talks directly from your PC to Microsoft (Microsoft Graph) to read email details it needs for your rules — sender, subject, date, folder and whether an email has been read — and to apply the changes you ask for. Where a rule or feature needs the text of an email, it is read in your PC’s memory and the full text is not kept. Emails are never uploaded to Mailbox automater. If you make a rule that forwards or replies, Microsoft delivers those emails to the people you chose or who wrote to you.</p>
+  <p>Rules never look in Deleted Items or Junk Email. A rule you set to delete moves emails to Deleted Items.</p>
+
+  <h2>Suggestions and reminders</h2>
+  <p>Once a day the app looks at who sent your emails from the last 90 days and which folder they ended up in, including Deleted Items, to suggest rules. You can turn this off in Settings. If you use the Reminders page, it also reads the text of emails that look like bills or renewals to find the date and amount, and compares emails you sent with the ones you received to see which have no answer. All of this happens on your PC.</p>
 
   <h2>What is saved on your PC</h2>
   <ul>
     <li>Your rules, folder choices, schedule and app settings.</li>
     <li>An activity history of what each run did (time, email subject and sender, action taken and rule used), plus what’s needed to undo a run (the email’s Microsoft ID, its original folder, and its previous categories, flag, read state and importance). It is kept for 90 days and then deleted automatically.</li>
     <li>Results of your folder and sender scans (folder names and counts; sender addresses, how many emails each sent and the ID of their latest email), and figures shown on the Insights screen. These are worked out on your PC.</li>
+    <li>What suggestions and reminders found: senders, folders and a few example subjects; company, date, amount and subject of bills; and the subject, date and recipients of emails with no answer.</li>
+    <li>A record of which emails were forwarded or replied to, and to whom, so none is sent twice.</li>
     <li>A technical log file used to diagnose problems, which stays on your PC unless you choose to send it to us.</li>
   </ul>
   <h2>Attachments you choose to save</h2>
